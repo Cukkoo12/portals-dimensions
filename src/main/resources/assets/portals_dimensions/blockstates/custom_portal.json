@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "horizontal=true": {
+      "model": "portals_dimensions:block/custom_portal_horizontal"
+    },
+    "horizontal=false,axis=x": {
+      "model": "portals_dimensions:block/custom_portal_ew"
+    },
+    "horizontal=false,axis=z": {
+      "model": "portals_dimensions:block/custom_portal_ns"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+bin/
+*.log
+*.lock
+.DS_Store
+Thumbs.db
+CLAUDE.md

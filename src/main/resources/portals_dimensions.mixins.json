@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.cukkoo.portals_dimensions.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["MinecraftServerMixin", "ServerLevelMixin", "EntityGravityMixin", "ServerPlayerBedMixin", "NaturalSpawnerMixin", "ServerPlayerRespawnMixin"],
+  "client": ["FogRendererMixin", "SkyRendererMixin", "WaterColorMixin", "AmbientSoundsMixin", "CloudRendererMixin", "LightmapMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "itemGroup.portals_dimensions": "Portals & Dimensions",
+  "item.portals_dimensions.custom_lighter": "Custom Lighter",
+  "block.portals_dimensions.custom_portal": "Custom Portal",
+  "portals_dimensions.lighter_gui": "Portal Configurator",
+  "portals_dimensions.portal_built": "Portal built successfully!",
+  "portals_dimensions.invalid_frame": "Invalid portal frame! Check frame blocks, width, and height.",
+  "portals_dimensions.settings_saved": "Settings saved.",
+  "portals_dimensions.dimension_created": "Dimension '%s' created.",
+  "portals_dimensions.dimension_deleted": "Dimension '%s' deleted."
+}

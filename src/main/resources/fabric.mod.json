@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "portals_dimensions",
+  "version": "${version}",
+  "name": "Portals & Dimensions",
+  "description": "Create custom portals with configurable frames and linked custom dimensions.",
+  "authors": ["Cukkoo"],
+  "contact": {
+    "sources": "https://github.com/Cukkoo12/portals-dimensions"
+  },
+  "license": "MIT",
+  "icon": "assets/portals_dimensions/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.cukkoo.portals_dimensions.PortalsDimensionsMod"]
+  },
+  "mixins": ["portals_dimensions.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.5",
+    "fabric-api": ">=0.145.3",
+    "minecraft": ">=26.1.0"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
